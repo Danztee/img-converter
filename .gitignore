@@ -1,0 +1,7 @@
+.venv
+landscape_input
+landscape_output
+portrait_input
+portrait_output
+__pycache__
+.DS_Store
